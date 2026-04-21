@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/1 - Camada de Apresentação/">
+    <Project Path="EscolaAPI/EscolaAPI.csproj" />
+  </Folder>
+  <Folder Name="/2 - Camada de Aplicação/">
+    <Project Path="Escola.APP/Escola.APP.csproj" />
+  </Folder>
+  <Folder Name="/3 - Camada de Dominio/">
+    <Project Path="Escola.Domain/Escola.Domain.csproj" />
+  </Folder>
+  <Folder Name="/4 - Camada de Infraestrutura/">
+    <Project Path="Escola.InfraData/Escola.InfraData.csproj" />
+  </Folder>
+  <Folder Name="/Itens de Solução/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+</Solution>
